@@ -91,6 +91,15 @@ through real-world projects and labs.
 
 ---
 
+### 🤖 [AI-Powered Secure Code Review Tool](https://github.com/qammer1122/AI-Secure-Code-Review-Tool)
+> Automated vulnerability detection using AI/ML and Bandit static analysis
+- Built **LSTM neural network** trained on security dataset to classify code vulnerabilities
+- Integrated **Bandit** static analyzer for comprehensive Python security scanning
+- Implemented **GitHub CI Pipeline** to automatically scan entire repositories
+- `Python` `TensorFlow` `Flask` `Bandit` `AI/ML` `Security Automation`
+
+---
+  
 ## 📜 Certifications
 
 | Certification | Issuer | Year |
